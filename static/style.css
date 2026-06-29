@@ -1,0 +1,40 @@
+body {
+    background-color: #f0f2f5;
+}
+/* Container das mensagens com rolagem interna */
+#chat-log {
+    height: 60vh;
+    overflow-y: auto;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+}
+/* Estilização dos balões de mensagem */
+.msg-box {
+    max-width: 75%;
+    margin-bottom: 12px;
+    padding: 10px 14px;
+    border-radius: 15px;
+    position: relative;
+    word-wrap: break-word;
+}
+/* Mensagens enviadas pelo outro usuário (Esquerda) */
+.msg-outra {
+    background-color: #f1f0f0;
+    color: #000000;
+    align-self: flex-start;
+    border-top-left-radius: 2px;
+}
+/* Mensagens enviadas por você (Direita) */
+.msg-minha {
+    background-color: #d9fdd3;
+    color: #000000;
+    align-self: flex-end;
+    border-top-right-radius: 2px;
+}
+.user-tag {
+    font-size: 0.75rem;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 2px;
+}
